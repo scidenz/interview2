@@ -1,0 +1,36 @@
+    @use '../abstracts/variables' as v;
+
+    //form
+      .formb {
+        padding: 12px 20px;
+        font-size: 16px;
+        background: v.$accent-color;
+        color: #fff;
+        outline: none;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: background 0.3s ease;
+
+        &:hover {
+          background: darken(v.$primary-color, 10%);
+          color: v.$neutral-color;
+        }
+      }
+
+      // footer
+      button {
+          padding: 10px;
+          background: v.$accent-color;
+          outline: 1px solid;
+          color: v.$neutral-color;
+          border: none;
+          border-radius: 5px;
+          cursor: pointer;
+          transition: background 0.3s ease;
+
+          &:hover {
+            background: darken(v.$secondary-color, 10%);
+            color: v.$primary-color;
+          }
+        }

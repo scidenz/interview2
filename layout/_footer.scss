@@ -1,0 +1,147 @@
+@use '../abstracts/variables' as v;
+
+.footer-container {
+  background: v.$accent-color;
+  color: v.$secondary-color;
+  padding: 60px 20px;
+  font-family: sans-serif;
+
+  .footer-columns {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 60px;
+    justify-content: space-between;
+
+    .footer-col {
+      flex: 1 1 220px; // 4 columns with flexible width
+      min-width: 200px;
+
+      .brew2 {
+        color: v.$secondary-color;
+      }
+
+      h3 {
+        font-size: 20px;
+        margin-bottom: 15px;
+        color: v.$secondary-color;
+      }
+
+      p a {
+        color: v.$secondary-color;
+        font-size: 18px;
+        line-height: 1.6;
+        text-decoration: none;
+      }
+
+      p a:hover {
+        color: v.$neutral-color;
+        font-size: 19px;
+        line-height: 1.6;
+        text-decoration: none;
+      }
+
+      p, address, ul, form {
+        color: v.$secondary-color;
+        font-size: 18px;
+        line-height: 1.6;
+      }
+
+      ul {
+        list-style: none;
+        padding: 0;
+
+        li {
+          margin-bottom: 10px;
+
+          a {
+            color: v.$secondary-color;
+            text-decoration: none;
+
+            &:hover {
+              color: v.$neutral-color;
+              font-size: 19px;
+            }
+          }
+        }
+      }
+
+      form {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+
+        input[type="email"] {
+          padding: 10px;
+          border-radius: 5px;
+          border: none;
+          font-size: 14px;
+          border: 1px solid v.$primary-color;
+
+          &:focus {
+          outline: transparent;
+          border-color: v.$secondary-color;
+          box-shadow: 0 0 5px v.$secondary-color;
+        }
+    }
+      }
+
+      .footer-logo {
+        max-width: 150px;
+        margin-bottom: 15px;
+      }
+    }
+  }
+
+  .footer-bottom {
+    text-align: center;
+    margin-top: 70px;
+    font-size: 13px;
+    color: #ccc;
+    height: 40px;
+    background: v.$neutral;
+    padding: 10px;
+
+    time {
+      font-weight: bold;
+    }
+  }
+}
+
+/* RESPONSIVE FOOTER */
+@media (max-width: 992px) {
+  .footer-columns {
+    justify-content: center;
+  }
+
+  .footer-col {
+    flex: 1 1 45%; /* 2 columns */
+  }
+}
+
+@media (max-width: 600px) {
+  .footer-columns {
+    flex-direction: column;
+    gap: 25px;
+    height: 100%;
+    text-align: center;
+  }
+
+  .footer-cols {
+    color: v.$secondary-color;
+  }
+
+  .footer-col {
+    flex: 1 1 100%;
+  
+  }
+
+  .footer-col form {
+    align-items: center;
+  }
+
+  .footer-col input,
+  .footer-col button {
+    width: 100%;
+  }
+}
+
